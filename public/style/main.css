@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.4s ease;
+}
+.center-box {
+  padding: 60px 100px;
+  border: 2px solid #00ff00;
+  color: #00ff00;
+  text-align: center;
+  transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+  box-shadow: 0 0 20px #00ff00;
+  font-family: monospace;
+  letter-spacing: 3px;
+  border-radius: 10px;
+}
+
+.center-box:hover {
+  border-color: red;
+  color: red;
+  box-shadow: 
+      0 0 20px red;
+  transform: scale(1.05);
+}
+
+.joke-form {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  align-items: center;
+}
+
+.joke-form select {
+  padding: 10px 20px;
+  background: black;
+  color: #00ff00;
+  border: 2px solid #00ff00;
+  border-radius: 6px;
+  font-family: monospace;
+  font-size: 18px;
+  text-align: center;
+  appearance: none;
+  transition: 0.3s ease;
+}
+ 
+.joke-form select:focus {
+  outline: none;             
+  border: 2px solid #00ff00;  
+  box-shadow: none;           
+}
+
+.joke-form select:hover {
+  box-shadow: 0 0 10px blue;
+}
+
+.joke-form button {
+  padding: 12px 25px;
+  background: black;
+  color: #00ff00;
+  border: 2px solid #00ff00;
+  border-radius: 6px;
+  font-family: monospace;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.joke-form button:hover {
+  background: #00ff00;
+  color: black;
+  box-shadow: 0 0 15px #00ff00;
+  transform: scale(1.05);
+}
+
+.home-btn {
+  margin-top: 20px;
+  padding: 10px 25px;
+  background: black;
+  color: #00ff00;
+  border: 2px solid #00ff00;
+  border-radius: 6px;
+  font-family: monospace;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.home-btn:hover {
+  background: #00ff00;
+  color: black;
+}
+
+.home-btn:active {
+  transform: scale(0.95);
+}
