@@ -10,33 +10,31 @@ A fun web application that generates random .
 ## Installation
 
 1. Clone this repository:
-
+   ```bash
    git clone https://github.com/YuvrajAlone/joke-generator.git
 
 2. Navigate to the project folder:
-
+    ```bash
    cd joke-generator
 
 3. Install dependencies:
-
+   ```bash
    npm i
-
-Running SERVER : 
+   
+## Running SERVER : 
    
    You can start the server using Nodemon :
-   
+   ```bash
    nodemon index.js
+   ```
+   After running the server, open your browser and go to: http://localhost:3000
 
-   After running the server, open your browser and go to:
-
-   http://localhost:3000
-
-Usage:
+## Usage:
 
 1. Open the web page.
 2. Click the button to fetch a random joke.
 3. Enjoy the joke displayed on your screen!
 
-API:
+## API:
 
-https://v2.jokeapi.dev/– used to fetch random jokes.
+[JokeAPI](https://v2.jokeapi.dev/) -used to fetch random jokes.
