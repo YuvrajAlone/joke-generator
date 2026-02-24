@@ -12,8 +12,6 @@ app.get("/" ,(req , res)=>{
 })
 
 app.post("/" , async (req , res) =>{
-    console.log(req.body);
-    console.log(result.data);
     try{
         const result = await axios.get("https://v2.jokeapi.dev/joke/"+ req.body.category +"?type=twopart")
         res.render("index.ejs" , {data: {
